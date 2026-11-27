@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090d"/>
+      <stop offset="55%" stop-color="#0d131d"/>
+      <stop offset="100%" stop-color="#171014"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a559"/>
+      <stop offset="50%" stop-color="#e5c17c"/>
+      <stop offset="100%" stop-color="#8b2626"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="12" fill="url(#grid)"/>
+  <rect x="32" y="32" width="1136" height="256" rx="8" fill="none" stroke="#d4a559" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="64" y="84" width="6" height="152" rx="3" fill="url(#accent)"/>
+  <text x="92" y="114" fill="#d4a559" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="5">INTERACTIVE SYSTEMS &amp; GAME ENGINE STUDIO</text>
+  <text x="90" y="176" fill="#f3efe6" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2">YRQVANN LABS</text>
+  <text x="92" y="218" fill="#9aa5b4" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">2.5D Noir Architecture  •  Custom GLSL Shaders  •  Procedural Animation &amp; Audio</text>
+  <rect x="92" y="242" width="210" height="2" fill="url(#accent)"/>
+  <text x="1136" y="266" text-anchor="end" fill="#6f7a8a" font-family="Consolas, monospace" font-size="13">WARSAW // EST. 2026 // GODOT 4.7</text>
+</svg>
