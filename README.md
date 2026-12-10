@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/studio-banner.svg" alt="YRQVANN LABS — Independent software studio" width="100%">
+  <img src="./assets/studio-signal.svg" alt="YRQVANN LABS — Independent software studio" width="100%">
 </p>
 
 # YRQVANN LABS

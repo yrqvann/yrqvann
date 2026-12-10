@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-labelledby="title">
+  <title id="title">YRQVANN LABS — Independent software studio</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .signal line {
+        transform-origin: 0 76px;
+        animation: signal 1.4s ease-in-out 3;
+      }
+      @keyframes signal {
+        0%, 100% { transform: scaleY(1); }
+        20% { transform: scaleY(.65); }
+        46% { transform: scaleY(1.35); }
+        68% { transform: scaleY(.83); }
+        83% { transform: scaleY(1.1); }
+      }
+    }
+  </style>
+  <rect width="1200" height="152" fill="#171717"/>
+  <rect y="149" width="1200" height="3" fill="#ad9d83"/>
+  <text x="45" y="76" fill="#f3f0e9" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1">YRQVANN LABS</text>
+  <text x="48" y="117" fill="#c6c1b6" font-family="Arial, Helvetica, sans-serif" font-size="26">Independent software studio</text>
+  <g class="signal" aria-hidden="true" fill="none" stroke="#ad9d83" stroke-width="8" stroke-linecap="round">
+    <line x1="940" y1="68" x2="940" y2="84" style="animation-delay:.06s"/>
+    <line x1="965" y1="58" x2="965" y2="94" style="animation-delay:.18s"/>
+    <line x1="990" y1="63" x2="990" y2="89" style="animation-delay:.09s"/>
+    <line x1="1015" y1="43" x2="1015" y2="109" style="animation-delay:.25s"/>
+    <line x1="1040" y1="52" x2="1040" y2="100" style="animation-delay:.17s"/>
+    <line x1="1065" y1="60" x2="1065" y2="92" style="animation-delay:.31s"/>
+    <line x1="1090" y1="66" x2="1090" y2="86" style="animation-delay:.21s"/>
+    <line x1="1115" y1="72" x2="1115" y2="80" style="animation-delay:.36s"/>
+  </g>
+</svg>
