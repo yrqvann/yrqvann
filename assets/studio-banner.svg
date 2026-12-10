@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" aria-labelledby="title description">
+  <title id="title">YRQVANN LABS</title>
+  <desc id="description">Independent software studio. A navy banner with three intersecting signal paths.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#08111f"/>
+      <stop offset="1" stop-color="#122038"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#7993bb" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="370" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1200v372H0z" fill="url(#background)"/>
+    <path d="M729 0h471v372H729z" fill="url(#grid)"/>
+    <path d="M729 0v372M0 311h1200" fill="none" stroke="#2b3c58"/>
+    <path d="M778 223h73l23-21 27 21h232M778 184h107l38-39 37 39h173M778 145h43l67-67 77 77h168" fill="none" stroke="#526d97" stroke-width="2"/>
+    <path d="M778 184h89l50-50 52 50h164" fill="none" stroke="#9e8dff" stroke-width="3"/>
+    <path d="M778 223h122l91-91 46 46 31-31h65" fill="none" stroke="#71e7d0" stroke-width="3"/>
+    <g fill="#71e7d0"><circle cx="778" cy="223" r="4"/><circle cx="991" cy="132" r="5"/><circle cx="1133" cy="147" r="4"/></g>
+    <g fill="#a998ff"><circle cx="778" cy="184" r="4"/><circle cx="917" cy="134" r="5"/><circle cx="1133" cy="184" r="4"/></g>
+    <path d="M60 64h21l10 10-10 10H60l10-10z" fill="#71e7d0"/>
+    <text x="109" y="80" fill="#a7b9d1" font-family="monospace" font-size="17" letter-spacing="3">INDEPENDENT SOFTWARE STUDIO</text>
+    <text x="54" y="174" fill="#f3f6ff" font-family="sans-serif" font-size="79" font-weight="700" letter-spacing="-2">YRQVANN</text>
+    <text x="55" y="263" fill="#71e7d0" font-family="sans-serif" font-size="79" font-weight="700" letter-spacing="-2">LABS</text>
+    <g fill="#a7b9d1" font-family="monospace" font-size="16" letter-spacing="2">
+      <text x="60" y="348">01  /  VOICE</text>
+      <text x="439" y="348">02  /  WEB + DATA</text>
+      <text x="808" y="348">03  /  INTERACTIVE</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="370" rx="18" fill="none" stroke="#344863" stroke-width="2"/>
+</svg>
